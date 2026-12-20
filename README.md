@@ -33,7 +33,11 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+<img width="1917" height="905" alt="Screenshot 2026-12-20 180812" src="https://github.com/user-attachments/assets/61cfe5a6-c539-4e4e-bb8f-7d0b8c48a494" />
+
 # Output:
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -79,7 +83,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="1916" height="906" alt="Screenshot 2026-12-20 181115" src="https://github.com/user-attachments/assets/25115887-5956-44bc-a286-5a8baabb445b" />
+
 # Output:
+<img width="1916" height="906" alt="Screenshot 2026-12-20 181115" src="https://github.com/user-attachments/assets/75df8914-8ac7-4dbc-b5e1-7f9adcdfb4b0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -123,7 +131,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1917" height="915" alt="Screenshot 2026-12-20 181700" src="https://github.com/user-attachments/assets/148cafd6-1f40-4b8c-ac58-b3d736178fb5" />
+
 # Output:
+<img width="1917" height="915" alt="Screenshot 2026-12-20 181700" src="https://github.com/user-attachments/assets/101092dd-608c-458a-939e-f83ae47c0d8e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -166,7 +178,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+<img width="1917" height="906" alt="Screenshot 2026-12-20 181903" src="https://github.com/user-attachments/assets/ba44ebdb-ae53-491b-8611-fea6b0c45aef" />
+
 # Output:
+<img width="1917" height="906" alt="Screenshot 2026-12-20 181903" src="https://github.com/user-attachments/assets/377219ac-29df-466d-a39b-b983c380b164" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -202,7 +218,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1917" height="911" alt="Screenshot 2026-12-20 182000" src="https://github.com/user-attachments/assets/9c99994e-5b08-4fcb-91da-7dba49134560" />
+
 # Output:
+<img width="1917" height="911" alt="Screenshot 2026-12-20 182000" src="https://github.com/user-attachments/assets/18062d79-afca-4cfd-8eec-0b0c06809643" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
